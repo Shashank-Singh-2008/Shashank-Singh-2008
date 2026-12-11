@@ -23,3 +23,8 @@
     alt="Animated Repository Galaxy"
   />
 </div>
+
+<!-- TECH STACK -->
+<h2>03 / TECH STACK.</h2>
+
+<!-- Include the technology stack -->
