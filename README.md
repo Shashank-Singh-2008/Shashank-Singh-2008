@@ -24,11 +24,6 @@
   />
 </div>
 
-<!-- TECH STACK -->
-<h2>03 / TECH STACK.</h2>
-
-<!-- Include the technology stack -->
-
 <!-- TECH STACK SECTION -->
 
 ## 🛠️ Tech Stack
@@ -73,7 +68,7 @@
 
 
 
-<h3 align="center">Let's Connect</h3>
+<h3 align="center">Let's make something memorable</h3>
 <p align="center">Full-Stack Developer · AI Engineering Enthusiast</p>
 
 <p align="center">
