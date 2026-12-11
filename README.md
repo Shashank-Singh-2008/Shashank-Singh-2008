@@ -18,8 +18,8 @@
 
 <div align="center">
   <img
-    src="./assets/repo-galaxy-animated.gif"
+    src="https://raw.githubusercontent.com/Shashank-Singh-2008/Shashank-Singh-2008/main/repo-galaxy-animated.gif"
     width="100%"
-    alt="Repository Galaxy"
+    alt="Animated Repository Galaxy"
   />
 </div>
