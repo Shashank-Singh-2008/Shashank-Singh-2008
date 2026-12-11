@@ -174,45 +174,17 @@ Concepts of RAG · Genrative AI
 
 
 
-
-<h2 align="center">Let's Connect</h2>
-
-<p align="center">
-  <i>Make something worth noticing.</i>
-</p>
+<h3 align="center">Let's Connect</h3>
+<p align="center">Full-Stack Developer · AI Engineering Enthusiast</p>
 
 <p align="center">
-  I like working with people who care about craft, context,
-  and shipping the useful version.
-</p>
-
-<hr>
-
-<h3 align="center">Build the next chapter.</h3>
-
-<p align="center">
-  <a href="mailto:s72824328@gmail.com">
-    <img src="https://cdn.simpleicons.org/gmail/EA4335"
-         width="18" height="18" alt="Gmail">
-    &nbsp; Email
-  </a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/Shashank-Singh-2008">
-    <img src="https://cdn.simpleicons.org/github/FFFFFF"
-         width="18" height="18" alt="GitHub">
-    &nbsp; GitHub
-  </a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/shashank-singh-419051362">
-    <img src="https://cdn.simpleicons.org/linkedin/0A66C2"
-         width="18" height="18" alt="LinkedIn">
-    &nbsp; LinkedIn
+    <img src="https://img.shields.io/badge/LINKEDIN-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://github.com/Shashank-Singh-2008">
+    <img src="https://img.shields.io/badge/GITHUB-Explore%20my%20work-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  <a href="mailto:s72824328@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-s72824328%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
 </p>
-
-<hr>
-
-<p align="center">
-  <sub>SHASHANK SINGH · BUILDING THINGS WITH CURIOSITY.</sub>
-</p>
->
