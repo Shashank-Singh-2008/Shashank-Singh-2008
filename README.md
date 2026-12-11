@@ -167,7 +167,7 @@
 
 <p>
 <sub>↗ CURRENTLY LEARNING</sub><br>
-PyTorch · Machine Learning · Deep Learning
+Concepts of RAG · Genrative AI 
 </p>
 
 </section>
