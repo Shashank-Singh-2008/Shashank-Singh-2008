@@ -31,146 +31,45 @@
 
 <!-- TECH STACK SECTION -->
 
-<section align="left">
+## 🛠️ Tech Stack
 
-<h2>03 / TECH STACK.</h2>
-<p><sub>TECHNOLOGIES I USE TO TURN IDEAS INTO PRODUCTS.</sub></p>
+### Programming Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-<!-- 01 / LANGUAGES -->
+### Frontend Development
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-<h3>01 — PROGRAMMING LANGUAGES</h3>
+### Backend & APIs
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat-square&logo=fastapi&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
-<table>
-<tr>
-<td align="center" width="120">
-<img src="https://cdn.simpleicons.org/python/3776AB" width="42" alt="Python"><br><br>
-<b>Python</b>
-</td>
-<td align="center" width="120">
-<img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="42" alt="JavaScript"><br><br>
-<b>JavaScript</b>
-</td>
-<td align="center" width="120">
-<img src="https://cdn.simpleicons.org/typescript/3178C6" width="42" alt="TypeScript"><br><br>
-<b>TypeScript</b>
-</td>
-</tr>
-</table>
+### AI Engineering & Generative AI
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-7C3AED?style=flat-square&logo=databricks&logoColor=white)
+![AI Agents](https://img.shields.io/badge/AI_Agents-00897B?style=flat-square&logo=probot&logoColor=white)
+![LLM Applications](https://img.shields.io/badge/LLM_Applications-111827?style=flat-square&logo=googlegemini&logoColor=white)
 
-<!-- 02 / FRONTEND -->
+### Tools & Deployment
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
-<h3>02 — FRONTEND DEVELOPMENT</h3>
+### Currently Learning
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=flat-square&logo=scikitlearn&logoColor=F7931E)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-6A5ACD?style=flat-square&logo=brain&logoColor=white)
 
-<table>
-<tr>
-<td align="center" width="120">
-<img src="https://cdn.simpleicons.org/react/61DAFB" width="42" alt="React"><br><br>
-<b>React</b>
-</td>
-<td align="center" width="120">
-<img src="https://cdn.simpleicons.org/nextdotjs/FFFFFF" width="42" alt="Next.js"><br><br>
-<b>Next.js</b>
-</td>
-<td align="center" width="120">
-<img src="https://cdn.simpleicons.org/html5/E34F26" width="42" alt="HTML5"><br><br>
-<b>HTML5</b>
-</td>
-<td align="center" width="120">
-<img src="https://cdn.simpleicons.org/css3/1572B6" width="42" alt="CSS3"><br><br>
-<b>CSS3</b>
-</td>
-</tr>
-</table>
-
-<!-- 03 / BACKEND & APIs -->
-
-<h3>03 — BACKEND & APIs</h3>
-
-<table>
-<tr>
-<td align="center" width="120">
-<img src="https://cdn.simpleicons.org/flask/FFFFFF" width="42" alt="Flask"><br><br>
-<b>Flask</b>
-</td>
-<td align="center" width="120">
-<img src="https://cdn.simpleicons.org/nodedotjs/339933" width="42" alt="Node.js"><br><br>
-<b>Node.js</b>
-</td>
-<td align="center" width="120">
-<img src="https://cdn.simpleicons.org/firebase/FFCA28" width="42" alt="Firebase"><br><br>
-<b>Firebase</b>
-</td>
-<td align="center" width="120">
-<img src="https://cdn.simpleicons.org/postman/FF6C37" width="42" alt="Postman"><br><br>
-<b>Postman</b>
-</td>
-</tr>
-</table>
-
-<!-- 04 / AI ENGINEERING -->
-
-<h3>04 — AI ENGINEERING</h3>
-
-<table>
-<tr>
-<td align="center" width="120">
-<img src="https://cdn.simpleicons.org/langchain/FFFFFF" width="42" alt="LangChain"><br><br>
-<b>LangChain</b>
-</td>
-<td align="center" width="120">
-<img src="https://cdn.simpleicons.org/openai/FFFFFF" width="42" alt="OpenAI"><br><br>
-<b>OpenAI</b>
-</td>
-<td align="center" width="120">
-<img src="https://cdn.simpleicons.org/pytorch/EE4C2C" width="42" alt="PyTorch"><br><br>
-<b>PyTorch</b>
-</td>
-<td align="center" width="120">
-<img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="42" alt="Hugging Face"><br><br>
-<b>Hugging Face</b>
-</td>
-</tr>
-</table>
-
-<p>
-<img src="https://img.shields.io/badge/RAG-20242B?style=flat-square" alt="RAG">
-<img src="https://img.shields.io/badge/AI_Agents-20242B?style=flat-square" alt="AI Agents">
-<img src="https://img.shields.io/badge/LLM_APIs-20242B?style=flat-square" alt="LLM APIs">
-</p>
-
-<!-- 05 / TOOLS -->
-
-<h3>05 — TOOLS & PLATFORMS</h3>
-
-<table>
-<tr>
-<td align="center" width="120">
-<img src="https://cdn.simpleicons.org/git/F05032" width="42" alt="Git"><br><br>
-<b>Git</b>
-</td>
-<td align="center" width="120">
-<img src="https://cdn.simpleicons.org/github/FFFFFF" width="42" alt="GitHub"><br><br>
-<b>GitHub</b>
-</td>
-<td align="center" width="120">
-<img src="https://cdn.simpleicons.org/visualstudiocode/007ACC" width="42" alt="VS Code"><br><br>
-<b>VS Code</b>
-</td>
-<td align="center" width="120">
-<img src="https://cdn.simpleicons.org/vercel/FFFFFF" width="42" alt="Vercel"><br><br>
-<b>Vercel</b>
-</td>
-</tr>
-</table>
-
-<hr>
-
-<p>
-<sub>↗ CURRENTLY LEARNING</sub><br>
-Concepts of RAG · Genrative AI 
-</p>
-
-</section>
 
 
 
