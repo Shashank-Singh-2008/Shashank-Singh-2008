@@ -18,26 +18,12 @@
 
 
 <div align="center">
-
-  <h1>Shashank Singh</h1>
-
-  <h3>AI ENGINEERING · TECHNOLOGY · STARTUPS</h3>
-
-  <p>
-    Building intelligent applications, exploring emerging technologies,
-    and turning ideas into real-world products.
-  </p>
-
-  <p>
-    <b>AI Engineering</b> &nbsp; · &nbsp;
-    <b>Full-Stack Development</b> &nbsp; · &nbsp;
-    <b>Product Building</b> &nbsp; · &nbsp;
-    <b>Startups</b> &nbsp; · &nbsp;
-    <b>Entrepreneurship</b>
-  </p>
-
+  <img
+    src="https://raw.githubusercontent.com/Shashank-Singh-2008/Shashank-Singh-2008/main/repo-galaxy-animated.gif"
+    width="100%"
+    alt="Animated Repository Galaxy"
+  />
 </div>
-
 
 <!-- TECH STACK SECTION -->
 
