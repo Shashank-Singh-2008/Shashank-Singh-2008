@@ -171,3 +171,35 @@ Concepts of RAG · Genrative AI
 </p>
 
 </section>
+
+
+<!-- EMAIL -->
+<a class="contact-link" href="mailto:s72824328@gmail.com">
+  <div class="icon">
+    <img src="https://cdn.simpleicons.org/gmail/FFFFFF" alt="Gmail">
+  </div>
+  <span class="link-type">EMAIL</span>
+  <span class="link-value">s72824328@gmail.com</span>
+</a>
+
+<!-- GITHUB -->
+<a class="contact-link"
+   href="https://github.com/Shashank-Singh-2008"
+   target="_blank" rel="noopener noreferrer">
+  <div class="icon">
+    <img src="https://cdn.simpleicons.org/github/FFFFFF" alt="GitHub">
+  </div>
+  <span class="link-type">GITHUB</span>
+  <span class="link-value">@shashank-singh-2008</span>
+</a>
+
+<!-- LINKEDIN -->
+<a class="contact-link"
+   href="https://www.linkedin.com/in/shashank-singh-419051362"
+   target="_blank" rel="noopener noreferrer">
+  <div class="icon">
+    <img src="https://cdn.simpleicons.org/linkedin/FFFFFF" alt="LinkedIn">
+  </div>
+  <span class="link-type">LINKEDIN</span>
+  <span class="link-value">Connect professionally ↗</span>
+</a>
