@@ -17,6 +17,27 @@
 
 
 <div align="center">
+  <table width="100%" style="border: 1px solid #2586ad; border-radius: 20px; background: linear-gradient(110deg, #071522, #0a1728, #11152a);">
+    <tr>
+      <td align="center" width="140">
+        <img src="https://github.com/Shashank-Singh-2008.png" width="96" height="96" style="border-radius: 50%; border: 2px solid #1599c9;" alt="Shashank Singh" />
+      </td>
+      <td align="left">
+        <h4><code>@shashank-singh-2008</code></h4>
+        <h1 style="color: #35b9f4;">Shashank Singh</h1>
+        <p>AI • Tech • Startups | AI Engineering | Full-Stack Development | Startups &amp; Product Building</p>
+        <p>
+          <img src="https://img.shields.io/badge/TypeScript-071a2a?style=flat&logo=typescript&logoColor=55c5f2" />
+          <img src="https://img.shields.io/badge/JavaScript-071a2a?style=flat&logo=javascript&logoColor=55c5f2" />
+          <img src="https://img.shields.io/badge/Python-071a2a?style=flat&logo=python&logoColor=55c5f2" />
+          <img src="https://img.shields.io/badge/HTML-071a2a?style=flat&logo=html5&logoColor=55c5f2" />
+        </p>
+      </td>
+    </tr>
+  </table>
+</div>
+
+<div align="center">
   <img
     src="https://raw.githubusercontent.com/Shashank-Singh-2008/Shashank-Singh-2008/main/repo-galaxy-animated.gif"
     width="100%"
