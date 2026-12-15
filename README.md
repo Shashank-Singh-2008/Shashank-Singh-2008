@@ -23,7 +23,6 @@
     alt="Animated Repository Galaxy"
   />
 </div>
-
 <!-- TECH STACK SECTION -->
 
 ## 🛠️ Tech Stack
