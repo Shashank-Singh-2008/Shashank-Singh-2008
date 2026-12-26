@@ -77,7 +77,7 @@
 
 
 <h3 align="center">Let's build something extraordinary</h3>
-<p align="center">Full-Stack Developer · AI Engineering Enthusiast</p>
+<p align="center">Full-Stack Engineer · AI &amp; LLM Builder · Always Shipping</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/shashank-singh-419051362">
