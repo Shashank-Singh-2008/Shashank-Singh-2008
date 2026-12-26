@@ -26,6 +26,12 @@
 </div>
 
 
+## About Me
+
+- Designing and shipping end-to-end web applications with **TypeScript**, **React**, **Next.js**, and **Node.js**.
+- Building practical **AI systems**—autonomous agents, **RAG pipelines**, and real-world **LLM workflows**.
+- Focused on clean architecture, sharp UI craft, and learning fast by building in public.
+
 <!-- TECH STACK SECTION -->
 
 ## 🛠️ Tech Stack
