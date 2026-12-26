@@ -76,7 +76,7 @@
 
 
 
-<h3 align="center">Let's make something memorable</h3>
+<h3 align="center">Let's build something extraordinary</h3>
 <p align="center">Full-Stack Developer · AI Engineering Enthusiast</p>
 
 <p align="center">
